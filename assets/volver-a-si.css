@@ -117,9 +117,27 @@
   .vs .guarantee { grid-template-columns: 1fr; justify-items: center; }
   .vs .faq summary { text-align: left; }
   .vs .faq details p { text-align: left; }
-  .vs .sticky-buy { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; gap: 12px; align-items: center; justify-content: space-between; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: rgba(15,14,12,.96); border-top: 1px solid var(--line); }
-  .js .vs .sticky-buy { transform: translateY(110%); transition: transform .45s ease; }
-  .js .vs .sticky-buy.is-visible { transform: none; }
+  .vs .sticky-buy {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 55;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(15,14,12,.96);
+    border-top: 1px solid var(--line);
+    transform: translateY(110%);
+    visibility: hidden;
+    transition: transform .45s ease;
+  }
+  .vs .sticky-buy.is-visible {
+    transform: none;
+    visibility: visible;
+  }
   .vs .sticky-buy__price { font-family: var(--serif); font-weight: 800; font-size: 1.15rem; line-height: 1; white-space: nowrap; }
   .vs .sticky-buy__price small { display: block; font-family: var(--sans); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
   .vs .sticky-buy .btn { width: auto; min-height: 46px; padding: 10px 20px; font-size: 0.78rem; }
@@ -848,11 +866,26 @@
   background-image: none;
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
+  transition: bottom 0.45s ease;
 }
 
 .vs-page .wa svg {
   width: 2.15rem;
   height: 2.15rem;
+}
+
+.vs-hero__media picture,
+.vs-stage picture,
+.vs-manifesto__media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.vs-stage picture,
+.vs-manifesto__media picture {
+  position: absolute;
+  inset: 0;
 }
 
 @media (max-width: 767px) {
@@ -878,10 +911,21 @@
   .vs-manifesto__rings { margin-inline: auto; }
 
   .vs-manifesto__copy {
+    flex-direction: column;
+    align-items: center;
     max-width: none;
     margin-inline: auto;
-    text-align: left;
+    text-align: center;
+    gap: 14px;
   }
+
+  .vs-manifesto__bar {
+    width: 42px;
+    height: 2px;
+  }
+
+  .vs-manifesto__title,
+  .vs-manifesto__kicker { text-align: center; }
 
   .vs-manifesto__title { font-size: clamp(1.55rem, 7.4vw, 2rem); }
 
@@ -889,7 +933,38 @@
     position: static;
     display: block;
     width: 96px;
-    margin: 22px 0 0 auto;
+    margin: 22px auto 0;
+  }
+
+  .vs-hero__offer { padding-right: 0; }
+
+  .vs-hero__lede,
+  .vs-hero__promise { margin-inline: auto; }
+
+  .vs-foot {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+    padding-right: var(--page-pad);
+    padding-left: var(--page-pad);
+  }
+
+  .vs-foot__copy { text-align: center; }
+
+  .vs-hero__eyebrow,
+  .vs-hero__kicker,
+  .vs .seal span,
+  .vs .sticky-buy__price small,
+  .vs .week__t small,
+  .vs .week__body h4,
+  .pay-switch button { font-size: 0.75rem; }
+
+  .seal-ring text { font-size: 12px; }
+
+  .js .vs-page:has(.sticky-buy.is-visible) .wa {
+    bottom: calc(var(--sticky-h, 4.5rem) + 16px + env(safe-area-inset-bottom));
   }
 }
 

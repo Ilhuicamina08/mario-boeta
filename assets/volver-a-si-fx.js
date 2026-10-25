@@ -423,14 +423,23 @@
 
     mm.add("(min-width: 1400px)", function () {
       ScrollTrigger.create({
-        trigger: section,
-        start: "top 75%",
-        end: "bottom top",
-        onToggle: function (self) {
-          rail.classList.toggle("is-on", self.isActive);
-          if (self.isActive) show(visibleWeek());
+        trigger: "#temario",
+        start: "top center",
+        end: "bottom center",
+        onEnter: function () {
+          rail.classList.add("is-on");
+          show(visibleWeek());
         },
-        onUpdate: function () { show(visibleWeek()); }
+        onEnterBack: function () {
+          rail.classList.add("is-on");
+          show(visibleWeek());
+        },
+        onLeave: function () { rail.classList.remove("is-on"); },
+        onLeaveBack: function () { rail.classList.remove("is-on"); },
+        onUpdate: function (self) {
+          if (self.isActive) show(visibleWeek());
+          else rail.classList.remove("is-on");
+        }
       });
       return function () { rail.classList.remove("is-on"); };
     });
@@ -742,6 +751,21 @@
     }
   }
 
+  function initWaLift() {
+    var bar = vs.querySelector(".sticky-buy");
+    if (!bar) return;
+    var probe = document.createElement("div");
+    probe.style.cssText = "position:fixed;left:0;bottom:0;height:env(safe-area-inset-bottom);pointer-events:none;visibility:hidden";
+    document.body.appendChild(probe);
+    function place() {
+      var safe = probe.offsetHeight || 0;
+      var height = Math.max(0, bar.offsetHeight - safe);
+      document.documentElement.style.setProperty("--sticky-h", height + "px");
+    }
+    place();
+    window.addEventListener("resize", place, { passive: true });
+  }
+
   initBackgrounds();
   initGarantia();
   initInversion();
@@ -755,6 +779,7 @@
   initTemario();
   initMicro();
   initVidrio();
+  initWaLift();
 
   requestAnimationFrame(refreshFx);
   window.addEventListener("load", refreshFx);

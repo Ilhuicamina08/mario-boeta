@@ -21,7 +21,7 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="stylesheet" href="assets/volver-a-si.css">
-  <link rel="preload" as="image" href="assets/img/mario-3.png" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/mario-3.webp" type="image/webp" fetchpriority="high">
 </head>
 <body class="page-program vs-page">
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -46,7 +46,10 @@
   <main id="contenido" tabindex="-1">
     <section class="vs-hero" data-hero>
       <div class="vs-hero__media">
-        <img class="vs-hero__photo" src="assets/img/mario-3.png" alt="Mario Boeta, coach, consultor y conferencista" width="1536" height="1024" fetchpriority="high" onerror="this.remove()">
+        <picture>
+          <source srcset="assets/img/mario-3.webp" type="image/webp">
+          <img class="vs-hero__photo" src="assets/img/mario-3.jpg" alt="Mario Boeta, coach, consultor y conferencista" width="1536" height="1024" fetchpriority="high" onerror="this.remove()">
+        </picture>
         <span class="vs-hero__mark" aria-hidden="true">MB</span>
         <div class="vs-hero__grain" aria-hidden="true"></div>
       </div>
@@ -102,7 +105,10 @@
     <!-- PARA QUIÉN -->
     <section class="section">
       <div class="vs-stage" aria-hidden="true">
-        <img src="assets/img/mario-4.png" alt="" onerror="this.remove()">
+        <picture>
+          <source srcset="assets/img/mario-4.webp" type="image/webp">
+          <img src="assets/img/mario-4.jpg" alt="" width="1536" height="1024" loading="lazy" onerror="this.remove()">
+        </picture>
         <span class="vs-glow vs-glow--a"></span>
         <span class="vs-glow vs-glow--b"></span>
       </div>
@@ -164,7 +170,10 @@
 
     <section class="section vs-manifesto" aria-label="Manifiesto">
       <div class="vs-manifesto__media" aria-hidden="true">
-        <img src="assets/img/mario-3.png" alt="" onerror="this.remove()">
+        <picture>
+          <source srcset="assets/img/mario-3.webp" type="image/webp">
+          <img src="assets/img/mario-3.jpg" alt="" width="1536" height="1024" loading="lazy" onerror="this.remove()">
+        </picture>
         <span class="vs-glow vs-glow--a"></span>
         <span class="vs-glow vs-glow--c"></span>
       </div>
@@ -205,7 +214,7 @@
     <!-- CÓMO SE VIVE -->
     <section class="section section--alt">
       <div class="vs-stage" aria-hidden="true">
-        <img src="assets/img/mario.jpg" alt="" onerror="this.remove()">
+        <img src="assets/img/mario.jpg" alt="" width="960" height="1280" loading="lazy" onerror="this.remove()">
         <span class="vs-glow vs-glow--b"></span>
         <span class="vs-glow vs-glow--c"></span>
       </div>
