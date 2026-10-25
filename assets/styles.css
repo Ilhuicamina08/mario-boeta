@@ -2491,13 +2491,33 @@ body.vs-page:has(.nav-check:checked) {
 }
 
 .vs-foot {
-  display: grid;
-  justify-items: center;
-  gap: 0.9rem;
-  padding: 2.2rem var(--page-pad) calc(2rem + env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  padding: 1.6rem max(var(--page-pad), calc(5.2rem + env(safe-area-inset-right))) calc(1.4rem + env(safe-area-inset-bottom)) var(--page-pad);
   border-top: 1px solid rgba(217, 168, 78, 0.25);
   background: #0b0a08;
-  text-align: center;
+  text-align: left;
+}
+
+.vs-foot .brand {
+  flex: none;
+  max-width: min(168px, 42vw);
+}
+
+.vs-foot .brand img {
+  width: 100%;
+  max-width: 168px;
+  max-height: 2.35rem;
+}
+
+.vs-foot__copy {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-align: right;
 }
 
 .vs-foot nav {
@@ -2528,13 +2548,6 @@ body.vs-page:has(.nav-check:checked) {
   display: flex;
   gap: 1.1rem;
   margin: 0;
-}
-
-.vs-foot__copy {
-  margin: 0.2rem 0 0;
-  color: rgba(255, 255, 255, 0.55);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
 }
 
 .vs-page .dock .btn {
@@ -2608,7 +2621,7 @@ body.vs-page:has(.nav-check:checked) {
   height: 100%;
   max-width: none;
   object-fit: cover;
-  object-position: 82% 32%;
+  object-position: 78% 28%;
   filter: saturate(0.65) contrast(0.82) brightness(0.78);
 }
 
@@ -2777,8 +2790,27 @@ body.vs-page:has(.nav-check:checked) {
 }
 
 .vs-page .site-nav a::after {
-  content: ".";
-  color: var(--gold);
+  content: none;
+}
+
+.vs-page .site-nav a.nav-enroll,
+.vs-page .site-nav a.nav-enroll:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-height: 2.65rem;
+  padding: 0.6rem 1.45rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f6dc8f 0%, #d9a84e 55%, #b9852f 100%);
+  color: #17140e;
+  font-family: Inter, var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
 }
 
 @media (max-width: 767px) {
@@ -2809,7 +2841,18 @@ body.vs-page:has(.nav-check:checked) {
     font-size: clamp(1.8rem, 8vw, 2.6rem);
     font-weight: 800;
     letter-spacing: -0.03em;
-    text-transform: lowercase;
+    text-transform: none;
+  }
+
+  .vs-page .site-header:has(.nav-check:checked) .site-nav a.nav-enroll {
+    width: min(100%, 16rem);
+    min-height: 3rem;
+    margin-top: 0.85rem;
+    font-family: Inter, var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
   }
 
   .vs-page .nav-toggle {
@@ -2865,26 +2908,25 @@ body.vs-page:has(.nav-check:checked) {
   .vs-page .nav-links {
     display: flex;
     align-items: center;
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
+    position: static;
+    transform: none;
   }
 
-  .vs-page .nav-talk {
-    margin-left: clamp(1rem, 2vw, 2rem);
+  .vs-page .nav-enroll {
+    margin-left: 0.85rem;
   }
 
   .vs-page .site-nav a {
     width: auto;
     min-height: 3rem;
-    padding-inline: 0.7rem;
+    padding-inline: 0.85rem;
     border: 0;
-    font-family: var(--font-body);
-    font-size: 0.82rem;
+    color: #f3ede2;
+    font-family: Inter, var(--font-body);
+    font-size: 0.98rem;
     font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: lowercase;
+    letter-spacing: 0.01em;
+    text-transform: none;
   }
 
   .vs-page .brand img {
@@ -3166,7 +3208,7 @@ body.vs-page:has(.nav-check:checked) {
   }
 
   .vs-hero__photo {
-    object-position: 70% 42%;
+    object-position: 62% 40%;
   }
 
   .vs-hero__media::after {
@@ -3270,33 +3312,17 @@ body.vs-page:has(.nav-check:checked) {
   }
 
   .vs-foot {
-    grid-template-columns: auto 1fr auto;
-    grid-template-areas:
-      "logo nav social"
-      "copy copy copy";
-    align-items: center;
-    justify-items: stretch;
-    text-align: left;
+    padding-left: clamp(1.5rem, 4vw, 3rem);
+    padding-right: calc(5.2rem + env(safe-area-inset-right));
   }
 
   .vs-foot .brand {
-    grid-area: logo;
-    max-width: none;
+    max-width: 190px;
   }
 
-  .vs-foot nav {
-    grid-area: nav;
-    justify-content: center;
-  }
-
-  .vs-foot__social {
-    grid-area: social;
-    justify-content: flex-end;
-  }
-
-  .vs-foot__copy {
-    grid-area: copy;
-    text-align: center;
+  .vs-foot .brand img {
+    max-width: 190px;
+    max-height: 2.6rem;
   }
 }
 

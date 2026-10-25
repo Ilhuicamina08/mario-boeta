@@ -3,28 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0B0B0B">
-  <meta name="description" content="Mario Boeta, coach, consultor y conferencista. Ayuda a personas y empresas a encontrar su propósito y trabajar desde ahí.">
+  <meta name="theme-color" content="#0b0a08">
+  <meta name="description" content="Volver a Sí: un proceso 1:1 de 8 semanas para volver a habitar tu vida, sin romper lo que ya construiste. Con Mario Boeta.">
   <meta name="author" content="Mario Boeta">
   <meta name="format-detection" content="telephone=no">
-  <meta property="og:title" content="Mario Boeta · Coach, consultor y conferencista">
-  <meta property="og:description" content="Ayudar a personas y empresas a encontrar su propósito y trabajar desde ahí.">
+  <meta property="og:title" content="Volver a Sí · Mario Boeta">
+  <meta property="og:description" content="Un proceso de 8 semanas para volver a habitar tu vida. Volver a ti, sin romper tu vida.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
   <meta property="og:image" content="assets/img/logo-volver-a-si.png">
-  <meta property="og:image:alt" content="Logotipo de Volver a Sí, de Mario Boeta">
-  <title>Mario Boeta · Coach, consultor y conferencista</title>
+  <meta property="og:image:alt" content="Logotipo de Volver a Sí, letras doradas sobre fondo negro">
+  <title>Volver a Sí · Mario Boeta</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231B1613'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Georgia' font-size='11' fill='%23F3E6C8'%3EMB%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
   <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/volver-a-si.css">
+  <link rel="preload" as="image" href="assets/img/mario-3.png" fetchpriority="high">
 </head>
-<body class="page-home">
+<body class="page-program vs-page">
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="site-header">
     <div class="site-header__bar">
-      <a class="brand" href="index.html"><img src="assets/img/logo1.png" alt="Mario Boeta" width="2346" height="375"></a>
+      <a class="brand" href="index.html"><img src="assets/img/logo1-header.png" alt="Mario Boeta" width="560" height="89"></a>
       <input class="nav-check" id="nav-toggle" type="checkbox">
       <label class="nav-toggle" for="nav-toggle" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
         <span class="nav-toggle__icon" aria-hidden="true"></span>
@@ -32,197 +35,371 @@
     </div>
     <nav class="site-nav" id="menu" aria-label="Principal">
       <span class="nav-links">
-        <a href="#contenido">inicio</a>
-        <a href="#programas">programas</a>
-        <a href="#sobre">sobre mí</a>
-        <a href="#contacto">contacto</a>
+        <a href="#metodo">Método</a>
+        <a href="#temario">Temario</a>
+        <a href="#faq">Preguntas</a>
       </span>
-      <a class="nav-talk" href="#contacto">hablemos</a>
+      <a class="nav-enroll" href="#inversion">Inscribirme</a>
     </nav>
   </header>
 
   <main id="contenido" tabindex="-1">
-    <section class="hero hero--stage" data-hero>
-      <div class="hero__media">
-        <img class="hero__photo" src="assets/img/mario-portada.png" alt="Mario Boeta, coach, consultor y conferencista" width="1672" height="941" fetchpriority="high" onerror="this.remove()">
-        <span class="hero__mark" aria-hidden="true">MB</span>
-        <div class="hero__grain" aria-hidden="true"></div>
+    <section class="vs-hero" data-hero>
+      <div class="vs-hero__media">
+        <img class="vs-hero__photo" src="assets/img/mario-3.png" alt="Mario Boeta, coach, consultor y conferencista" width="1536" height="1024" fetchpriority="high" onerror="this.remove()">
+        <span class="vs-hero__mark" aria-hidden="true">MB</span>
+        <div class="vs-hero__grain" aria-hidden="true"></div>
       </div>
-      <div class="hero__dots" aria-hidden="true"></div>
-      <div class="hero__copy">
-        <span class="hero__rule" aria-hidden="true"></span>
-        <p class="eyebrow">Coach · Consultor · Conferencista</p>
+      <div class="vs-hero__dots" aria-hidden="true"></div>
+      <div class="vs-hero__copy">
+        <span class="vs-hero__rule" aria-hidden="true"></span>
+        <p class="vs-hero__eyebrow">Coach · Consultor · Conferencista</p>
         <h1><span>mario</span><span>boeta</span></h1>
-        <div class="hero__offer">
-          <p class="hero__kicker">Programa 1:1 · 100% online</p>
-          <p class="hero__program">volver a <span class="gold">sí</span></p>
-          <p class="hero__lede">Un proceso de 8 semanas para volver a habitar tu vida.</p>
-          <p class="hero__promise">Volver a ti, sin romper tu vida.</p>
-          <ul class="hero__facts">
+        <div class="vs-hero__offer">
+          <p class="vs-hero__kicker">Programa 1:1 · 100% online</p>
+          <p class="vs-hero__program">volver a <span class="gold">sí</span></p>
+          <p class="vs-hero__lede">Un proceso de 8 semanas para volver a habitar tu vida.</p>
+          <p class="vs-hero__promise">Volver a ti, sin romper tu vida.</p>
+          <ul class="vs-hero__facts">
             <li>8 semanas + sesión introductoria</li>
             <li>Sesiones 1:1 conmigo</li>
             <li>Empiezas cuando te inscribes</li>
           </ul>
-          <div class="hero__actions">
-            <a class="hero__cta" href="https://wa.me/529381886929?text=Hola%20Mario%2C%20quiero%20inscribirme%20a%20Volver%20a%20S%C3%AD.">
+          <div class="vs-actions">
+            <a class="vs-link" href="#inversion">
               <span>quiero inscribirme</span>
-              <span class="hero__cta-line" aria-hidden="true"></span>
+              <span class="vs-link__line" aria-hidden="true"></span>
             </a>
-            <a class="hero__cta hero__cta--ghost" href="programas/volver-a-si.html#temario">ver temario</a>
+            <a class="vs-link vs-link--ghost" href="#temario">ver temario</a>
           </div>
         </div>
       </div>
-      <p class="hero__scroll"><span>desliza</span><span class="hero__scroll-line" aria-hidden="true"></span></p>
-      <p class="hero__social">
-        <a href="https://www.instagram.com/marioboetamx/" rel="noopener noreferrer">instagram</a>
-        <a href="https://wa.me/529381886929?text=Hola%20Mario%2C%20vi%20tu%20sitio%20y%20me%20gustar%C3%ADa%20platicar%20contigo.">whatsapp</a>
+      <p class="vs-hero__scroll"><span>desliza</span><span class="vs-hero__scroll-line" aria-hidden="true"></span></p>
+      <p class="vs-hero__social">
+        <a href="https://www.instagram.com/marioboetamx/" target="_blank" rel="noopener noreferrer">instagram</a>
+        <a href="https://wa.me/529381886929?text=Hola%20Mario%2C%20quiero%20inscribirme%20a%20Volver%20a%20S%C3%AD." target="_blank" rel="noopener noreferrer">whatsapp</a>
       </p>
     </section>
 
-    <section class="section" id="programas">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="ornament" aria-hidden="true"></div>
-          <h2>Programas</h2>
-          <p>Elige por dónde quieres entrar. Cada uno abre su propia página.</p>
-        </div>
+<div class="vs">
 
-        <a class="feature" href="programas/volver-a-si.html">
-          <p class="eyebrow">01 · Destacado</p>
-          <h3 class="feature__name">
-            <img src="assets/img/logo-volver-a-si.png" alt="" width="1080" height="1080" loading="lazy" onerror="this.remove()">
-            <span>Volver a Sí</span>
-          </h3>
-          <p class="feature__text">Un proceso de 8 semanas para volver a habitar tu vida.</p>
-          <p class="feature__promise">Volver a ti, sin romper tu vida.</p>
-          <span class="feature__go">Ver el programa</span>
-        </a>
-
-        <div class="catalog-grid">
-          <a class="catalog-card" href="programas/conferencias.html">
-            <span class="catalog-card__num">02</span>
-            <h3>Conferencias</h3>
-            <p>Propósito, liderazgo sostenible y salir del automático, frente a tu equipo.</p>
-            <span class="catalog-card__go">Ver la página</span>
-          </a>
-          <a class="catalog-card" href="programas/conferencias.html#teambuilding">
-            <span class="catalog-card__num">03</span>
-            <h3>Teambuilding</h3>
-            <p>Un espacio para que el equipo se mire, se diga la verdad y salga con acuerdos.</p>
-            <span class="catalog-card__go">Ver teambuilding</span>
-          </a>
-          <a class="catalog-card" href="programas/inmersiones.html">
-            <span class="catalog-card__num">04</span>
-            <h3>Inmersiones</h3>
-            <p>Retiros presenciales de cupo limitado: soltar, reconectar y decidir.</p>
-            <span class="catalog-card__go">Ver la página</span>
-          </a>
-          <a class="catalog-card" href="https://wa.me/529381886929?text=Hola%20Mario%2C%20av%C3%ADsame%20cuando%20abra%20Katharsis.">
-            <span class="catalog-card__num">05</span>
-            <span class="tag">Próximamente</span>
-            <h3>Katharsis</h3>
-            <p>Una experiencia que está por abrirse. Si quieres enterarte primero, escríbeme.</p>
-            <span class="catalog-card__go">Avisarme por WhatsApp</span>
-          </a>
-          <a class="catalog-card" href="https://wa.me/529381886929?text=Hola%20Mario%2C%20me%20interesa%20tu%20libro.%20%C2%BFMe%20cuentas%20c%C3%B3mo%20conseguirlo%3F">
-            <span class="catalog-card__num">06</span>
-            <h3>Mi libro</h3>
-            <p>Si quieres el libro, te cuento cómo conseguirlo.</p>
-            <span class="catalog-card__go">Pedir información</span>
-          </a>
+    <!-- ¿TE SUENA FAMILIAR? -->
+    <section class="section section--alt">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">¿Te suena familiar?</span>
+          <h2>Cumples con todo… menos contigo</h2>
         </div>
+        <ul class="checklist reveal">
+          <li>Vives en automático, aunque por fuera todo parezca estar bien.</li>
+          <li>Sientes culpa cada vez que intentas priorizarte.</li>
+          <li>Tu cuerpo ya te está cobrando la factura.</li>
+          <li>Sostienes a todos — trabajo, familia, equipo — y te has dejado al final.</li>
+        </ul>
       </div>
     </section>
 
-    <section class="section band--ink">
-      <div class="wrap">
-        <div class="ornament" aria-hidden="true"></div>
-        <blockquote class="pull">
-          <p><span class="q" aria-hidden="true">“</span>Volver a ti, sin romper tu vida.</p>
-        </blockquote>
+    <!-- PARA QUIÉN -->
+    <section class="section">
+      <div class="vs-stage" aria-hidden="true">
+        <img src="assets/img/mario-4.png" alt="" onerror="this.remove()">
+        <span class="vs-glow vs-glow--a"></span>
+        <span class="vs-glow vs-glow--b"></span>
       </div>
-    </section>
-
-    <section class="section" id="sobre">
-      <div class="wrap about">
-        <div class="about__copy">
-          <div class="ornament" aria-hidden="true"></div>
-          <div class="section-head">
-            <h2>Sobre mí</h2>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">¿Para quién es?</span>
+          <h2>Volver a Sí es para ti si…</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card reveal vs-glass">
+            <span class="card__num">01</span>
+            <h3>Eres profesional, directiva o emprendedora</h3>
+            <p>Tienes entre 35 y 55 años y has construido mucho con tu esfuerzo.</p>
           </div>
-          <div class="prose">
-            <p>Mario Boeta es coach, consultor y conferencista. Acompaña a personas y a empresas que ya construyeron mucho y, en el camino, se fueron dejando al final.</p>
-            <p>Su trabajo cabe en una frase: ayudar a encontrar el propósito y a trabajar desde ahí. En una sesión, en una conferencia o en un retiro, el movimiento es el mismo. Volver a ti. Desde ahí, decidir.</p>
-            <p>No promete una reinvención ruidosa. Promete presencia, límites y una dirección que se puede sostener el lunes.</p>
+          <div class="card reveal vs-glass">
+            <span class="card__num">02</span>
+            <h3>Lo sostienes todo</h3>
+            <p>Trabajo, familia, equipo… y en esa lista tú quedaste al final.</p>
+          </div>
+          <div class="card reveal vs-glass">
+            <span class="card__num">03</span>
+            <h3>Sabes que algo tiene que cambiar</h3>
+            <p>Pero no quieres romper lo que ya construiste para lograrlo.</p>
           </div>
         </div>
-        <figure class="shot">
-          <img src="assets/img/mario-2.jpg" alt="Mario Boeta durante su trabajo con personas y equipos" width="900" height="1125" loading="lazy" onerror="this.remove()">
-          <span class="shot__mark" aria-hidden="true"><span>MB</span></span>
-        </figure>
       </div>
     </section>
 
-    <section class="section band--sand" id="ayuda">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="ornament" aria-hidden="true"></div>
-          <h2>Cómo te puedo ayudar</h2>
-          <p>Tres puertas. El mismo punto de partida: volver a ti y trabajar desde ahí.</p>
+    <!-- PROMESA: ANTES / DESPUÉS -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">La promesa</span>
+          <h2>“Volver a ti, sin romper tu vida.”</h2>
+          <p>No te voy a cambiar la vida en 8 semanas. Te voy a devolver a ti, y eso cambia cómo vives todo lo demás.</p>
         </div>
-        <div class="paths">
-          <a class="path" href="programas/volver-a-si.html">
-            <span class="path__num">01</span>
-            <h3>Para ti</h3>
-            <p>Un proceso 1:1 de 8 semanas para volver a habitar tu vida, sin romper lo que ya construiste.</p>
-            <span class="path__go">Volver a Sí</span>
-          </a>
-          <a class="path" href="programas/conferencias.html">
-            <span class="path__num">02</span>
-            <h3>Para tu empresa</h3>
-            <p>Conferencias, talleres y teambuilding para equipos que cumplen mucho y sienten poco.</p>
-            <span class="path__go">Ver conferencias</span>
-          </a>
-          <a class="path" href="programas/inmersiones.html">
-            <span class="path__num">03</span>
-            <h3>Para vivirlo</h3>
-            <p>Un retiro presencial, de cupo limitado, para soltar, reconectar y decidir cómo vuelves.</p>
-            <span class="path__go">Ver inmersiones</span>
-          </a>
+        <div class="compare">
+          <div class="card reveal">
+            <h3>Antes</h3>
+            <ul>
+              <li>Cansada o saturada.</li>
+              <li>Operando por deber.</li>
+              <li>Con culpa al priorizarte.</li>
+              <li>Sosteniendo a todos, menos a ti misma.</li>
+            </ul>
+          </div>
+          <div class="card card--after reveal">
+            <h3>Después</h3>
+            <ul>
+              <li>Presente y con dirección interna.</li>
+              <li>Eligiéndote sin culpa.</li>
+              <li>Con límites reales y sostenibles.</li>
+              <li>Habitando tu propia vida.</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="contacto">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="ornament" aria-hidden="true"></div>
-          <h2>Contacto</h2>
-          <p>Si algo de esto ya te sonó, escríbeme. Leemos el mensaje y te respondemos por ahí.</p>
+    <section class="section vs-manifesto" aria-label="Manifiesto">
+      <div class="vs-manifesto__media" aria-hidden="true">
+        <img src="assets/img/mario-3.png" alt="" onerror="this.remove()">
+        <span class="vs-glow vs-glow--a"></span>
+        <span class="vs-glow vs-glow--c"></span>
+      </div>
+      <div class="vs-glass vs-manifesto__panel">
+        <svg class="vs-manifesto__rings" viewBox="0 0 140 78" aria-hidden="true">
+          <circle cx="52" cy="39" r="26" fill="none" stroke="currentColor" stroke-width="1.2"></circle>
+          <circle cx="88" cy="39" r="26" fill="none" stroke="currentColor" stroke-width="1.2"></circle>
+        </svg>
+        <div class="vs-manifesto__copy">
+          <span class="vs-manifesto__bar" aria-hidden="true"></span>
+          <div>
+            <h2 class="vs-manifesto__title">volver a ti, sin romper tu vida.</h2>
+            <p class="vs-manifesto__kicker">PROGRAMA 1:1 · 8 SEMANAS</p>
+          </div>
         </div>
-        <div class="contact-actions">
-          <a class="btn btn--solid" href="https://wa.me/529381886929?text=Hola%20Mario%2C%20vi%20tu%20sitio%20y%20me%20gustar%C3%ADa%20platicar%20contigo.">Escribir por WhatsApp</a>
-          <a class="btn btn--ghost" href="mailto:administracion@marioboeta.com">Enviar un correo</a>
-        </div>
-        <p class="note"><a class="email" href="mailto:administracion@marioboeta.com">administracion@marioboeta.com</a></p>
+        <img class="vs-manifesto__logo" src="assets/img/logo-volver-a-si.png" alt="Volver a Sí" width="320" height="80">
       </div>
     </section>
+
+    <!-- MÉTODO -->
+    <section class="section" id="metodo">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">El método</span>
+          <h2>Un método, no una improvisación</h2>
+          <p>Trabajamos cuerpo, emoción, identidad, decisiones y dirección — en ese orden, para que el cambio se sostenga.</p>
+        </div>
+        <div class="grid-5">
+          <div class="card reveal"><span class="card__num">1</span><h3>Cuerpo</h3><p>Energía y presencia</p></div>
+          <div class="card reveal"><span class="card__num">2</span><h3>Emoción</h3><p>Culpa y autoexigencia</p></div>
+          <div class="card reveal"><span class="card__num">3</span><h3>Identidad</h3><p>El rol vs. quién eres</p></div>
+          <div class="card reveal"><span class="card__num">4</span><h3>Conducta</h3><p>Límites y decisiones</p></div>
+          <div class="card reveal"><span class="card__num">5</span><h3>Dirección</h3><p>Deseo y propósito</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO SE VIVE -->
+    <section class="section section--alt">
+      <div class="vs-stage" aria-hidden="true">
+        <img src="assets/img/mario.jpg" alt="" onerror="this.remove()">
+        <span class="vs-glow vs-glow--b"></span>
+        <span class="vs-glow vs-glow--c"></span>
+      </div>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Cómo se vive el proceso</span>
+          <h2>El ritmo de cada semana</h2>
+          <p>100% online y 1:1, solo tú y yo. Es evergreen: empiezas en cuanto te inscribes, sin esperar a que arranque un grupo.</p>
+        </div>
+        <div class="grid-4">
+          <div class="card reveal vs-glass">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6"/></svg></span>
+            <h3>Workbook + video</h3><p>Recibes el material de la semana.</p>
+          </div>
+          <div class="card reveal vs-glass">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+            <h3>Trabajo personal</h3><p>Haces los ejercicios guiados.</p>
+          </div>
+          <div class="card reveal vs-glass">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></span>
+            <h3>Sesión 1:1</h3><p>Al cierre de semana integramos todo.</p>
+          </div>
+          <div class="card reveal vs-glass">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <h3>Aplicación práctica</h3><p>Te llevas decisiones concretas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMARIO -->
+    <section class="section" id="temario">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">Temario</span>
+          <h2>8 semanas, un paso a la vez</h2>
+          <p>Toca cada semana para ver qué trabajamos y con qué te quedas.</p>
+        </div>
+        <div class="weeks reveal">
+          <details class="week" open>
+            <summary><span class="week__n">01</span><span class="week__t"><small>Semana 1</small><strong>Salir del automático y entender qué te está pasando</strong></span><span class="week__plus">+</span></summary>
+            <div class="week__body">
+              <div><h4>Qué trabajamos</h4><ul><li>Diagnóstico de tu realidad actual.</li><li>Tus patrones de autoabandono.</li><li>Tu primer mapa claro de desconexión.</li></ul></div>
+              <div class="week__result"><h4>Resultado</h4><p>Claridad: entiendes con precisión qué te está pasando y por qué.</p></div>
+            </div>
+          </details>
+          <details class="week">
+            <summary><span class="week__n">02</span><span class="week__t"><small>Semana 2</small><strong>Recuperar tu energía y volver a habitar tu cuerpo</strong></span><span class="week__plus">+</span></summary>
+            <div class="week__body">
+              <div><h4>Qué trabajamos</h4><ul><li>Diagnóstico de tu energía real.</li><li>Señales de tu cuerpo que has ignorado.</li><li>Regulación básica de tu sistema.</li></ul></div>
+              <div class="week__result"><h4>Resultado</h4><p>Presencia y margen interno.</p></div>
+            </div>
+          </details>
+          <details class="week">
+            <summary><span class="week__n">03</span><span class="week__t"><small>Semana 3</small><strong>Dejar de ser la que sostiene todo</strong></span><span class="week__plus">+</span></summary>
+            <div class="week__body">
+              <div><h4>Qué trabajamos</h4><ul><li>El rol que cargas: la fuerte, la responsable.</li><li>De dónde viene ese personaje.</li><li>Qué te cuesta seguir sosteniéndolo.</li></ul></div>
+              <div class="week__result"><h4>Resultado</h4><p>Conciencia y separación entre tu identidad y el rol.</p></div>
+            </div>
+          </details>
+          <details class="week">
+            <summary><span class="week__n">04</span><span class="week__t"><small>Semana 4</small><strong>Romper la culpa y el mandato del sacrificio</strong></span><span class="week__plus">+</span></summary>
+            <div class="week__body">
+              <div><h4>Qué trabajamos</h4><ul><li>Cuándo aparece tu culpa al elegirte.</li><li>El mandato silencioso detrás de esa culpa.</li><li>Permiso real para priorizarte.</li></ul></div>
+              <div class="week__result"><h4>Resultado</h4><p>Permiso interno, sin culpa.</p></div>
+            </div>
+          </details>
+          <details class="week">
+            <summary><span class="week__n">05</span><span class="week__t"><small>Semana 5</small><strong>Recuperar tu tiempo y poner límites reales</strong></span><span class="week__plus">+</span></summary>
+            <div class="week__body">
+              <div><h4>Qué trabajamos</h4><ul><li>A dónde se van tu tiempo y tu energía.</li><li>Los límites que necesitas con más urgencia.</li><li>Margen real en tu agenda.</li></ul></div>
+              <div class="week__result"><h4>Resultado</h4><p>Espacio propio y más agencia.</p></div>
+            </div>
+          </details>
+          <details class="week">
+            <summary><span class="week__n">06</span><span class="week__t"><small>Semana 6</small><strong>Reconectar con lo que quieres de verdad</strong></span><span class="week__plus">+</span></summary>
+            <div class="week__body">
+              <div><h4>Qué trabajamos</h4><ul><li>Qué te expande y qué te apaga.</li><li>Deseo propio vs. deseo prestado.</li><li>Tu brújula interna.</li></ul></div>
+              <div class="week__result"><h4>Resultado</h4><p>Dirección interna.</p></div>
+            </div>
+          </details>
+          <details class="week">
+            <summary><span class="week__n">07</span><span class="week__t"><small>Semana 7</small><strong>Transformar la forma en que te relacionas</strong></span><span class="week__plus">+</span></summary>
+            <div class="week__body">
+              <div><h4>Qué trabajamos</h4><ul><li>En qué vínculos te pierdes con más facilidad.</li><li>Presencia real vs. función.</li><li>Tu primer movimiento hacia vínculos conscientes.</li></ul></div>
+              <div class="week__result"><h4>Resultado</h4><p>Vínculos más sanos, sin dejar de estar contigo.</p></div>
+            </div>
+          </details>
+          <details class="week">
+            <summary><span class="week__n">08</span><span class="week__t"><small>Semana 8</small><strong>Integrar tu nueva identidad y sostener el cambio</strong></span><span class="week__plus">+</span></summary>
+            <div class="week__body">
+              <div><h4>Qué trabajamos</h4><ul><li>Reconocer todo lo recorrido.</li><li>Cerrar la identidad anterior.</li><li>Tu plan de sostén a 90 días.</li></ul></div>
+              <div class="week__result"><h4>Resultado</h4><p>Un nuevo punto de partida, sostenible.</p></div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVERSIÓN -->
+    <section class="section section--alt" id="inversion">
+      <div class="vs-price-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="price reveal vs-glass vs-glass--gold">
+          <span class="eyebrow">Tu inversión</span>
+          <div class="price__name">Volver a Sí</div>
+          <div class="price__by">Por Mario Boeta</div>
+          <div class="price__amount gold">$1,800 <small>USD</small></div>
+          <p class="price__note">Incluye sesión introductoria, 8 semanas, workbooks, audios y videos, sesiones 1:1 y garantía.</p>
+          <div class="price__options">
+            <div><strong>Pago único</strong><span>$1,800 USD antes de iniciar.</span></div>
+            <div><strong>Dos pagos</strong><span>$900 USD antes de iniciar + $900 USD en la semana 4.</span></div>
+          </div>
+          <a class="btn btn--gold" href="https://wa.me/529381886929?text=Hola%20Mario%2C%20quiero%20inscribirme%20a%20Volver%20a%20S%C3%AD" target="_blank" rel="noopener">Quiero inscribirme</a>
+          <div class="price__methods">
+            <span class="chip">Transferencia</span>
+            <span class="chip">Enlace de pago</span>
+            <span class="chip">Tarjeta crédito / débito</span>
+            <span class="chip">Efectivo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GARANTÍA -->
+    <section class="section">
+      <div class="container">
+        <div class="guarantee reveal">
+          <div class="seal vs-glass vs-glass--gold"><div><b>100%</b><span>Garantía de<br>devolución</span></div></div>
+          <div>
+            <span class="eyebrow">Para que decidas con tranquilidad</span>
+            <h2>Si no es para ti, recuperas tu inversión</h2>
+            <p>Si cumples tus primeras 4 sesiones 1:1, entregas los 4 workbooks correspondientes y realizas las prácticas centrales de cada semana, y aun así sientes que el proceso no es para ti, recuperas el 100% de tu inversión.</p>
+            <p class="quote">“Esta garantía no existe para evitar el compromiso. Existe para sostenerlo.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Lo que más me preguntan</h2>
+        </div>
+        <div class="faq reveal">
+          <details><summary>¿Cuándo empiezo?</summary><p>En cuanto te inscribes. El programa es evergreen, así que no tienes que esperar a que se abra un grupo.</p></details>
+          <details><summary>¿Es en grupo o individual?</summary><p>Es 100% individual: solo tú y yo, en sesiones 1:1 online al cierre de cada semana.</p></details>
+          <details><summary>¿Cuánto tiempo necesito a la semana?</summary><p>Revisas el workbook y el video, haces los ejercicios guiados a tu ritmo y tienes una sesión 1:1 al final de la semana.</p></details>
+          <details><summary>Tengo una agenda muy llena, ¿me sirve?</summary><p>Está pensado justo para ti. El objetivo es volver a ti sin romper tu vida, y una de las semanas se dedica a recuperar tu tiempo y poner límites reales.</p></details>
+          <details><summary>¿Cómo puedo pagar?</summary><p>En un pago de $1,800 USD o en dos pagos de $900 USD (antes de iniciar y en la semana 4). Aceptamos transferencia, enlace de pago, tarjeta de crédito o débito y efectivo.</p></details>
+          <details><summary>¿Y si no es para mí?</summary><p>Tienes garantía: si completas tus primeras 4 sesiones, los 4 workbooks y las prácticas centrales, y sientes que no es para ti, recuperas el 100% de tu inversión.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section cta-final">
+      <div class="container reveal">
+        <span class="eyebrow">Volver a Sí</span>
+        <h2>¿Lista para volver a ti?</h2>
+        <p>No estás rota. Estás desconectada de ti después de sostener demasiado tiempo a todos los demás.</p>
+        <div class="btn-row">
+          <a class="btn btn--gold" href="https://wa.me/529381886929?text=Hola%20Mario%2C%20quiero%20inscribirme%20a%20Volver%20a%20S%C3%AD" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+          <a class="btn btn--ghost" href="mailto:administracion@marioboeta.com?subject=Volver%20a%20S%C3%AD">Escríbeme por correo</a>
+        </div>
+      </div>
+    </section>
+
+  <div class="sticky-buy">
+    <div class="sticky-buy__price"><small>Volver a Sí</small>$1,800 USD</div>
+    <a class="btn btn--gold" href="#inversion">Inscribirme</a>
+  </div>
+
+</div>
+
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="ornament" aria-hidden="true"></div>
-      <p class="site-footer__name">Mario Boeta</p>
-      <p>Coach · Consultor · Conferencista</p>
-      <p><a href="https://www.instagram.com/marioboetamx/" rel="noopener noreferrer">Instagram</a></p>
-      <p><a class="email" href="mailto:administracion@marioboeta.com">administracion@marioboeta.com</a></p>
-      <p class="fine">© 2026 Mario Boeta. Ayudar a personas y empresas a encontrar su propósito y trabajar desde ahí.</p>
-    </div>
+  <footer class="vs-foot">
+    <a class="brand" href="index.html"><img src="assets/img/logo1.png" alt="Mario Boeta" width="2346" height="375"></a>
+    <p class="vs-foot__copy">© 2026 Mario Boeta. Todos los derechos reservados.</p>
   </footer>
 
-  <a class="wa" href="https://wa.me/529381886929?text=Hola%20Mario%2C%20vi%20tu%20sitio%20y%20me%20gustar%C3%ADa%20platicar%20contigo." aria-label="Escribir por WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.5 3.5A11 11 0 0 0 2.1 17.2L1 23l5.9-1.1A11 11 0 0 0 12 23a11 11 0 0 0 8.5-19.5zM12 21a9 9 0 0 1-4.6-1.3l-.3-.2-3.5.7.7-3.4-.2-.3A9 9 0 1 1 12 21zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.2-.3a.5.5 0 0 0 0-.5c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.5 4c.5.2 1 .4 1.5.5a3.6 3.6 0 0 0 1.7.1 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>
+  <a class="wa" href="https://wa.me/529381886929?text=Hola%20Mario%2C%20quiero%20inscribirme%20a%20Volver%20a%20S%C3%AD." target="_blank" rel="noopener noreferrer" aria-label="Inscribirme por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
+
   <script src="assets/main.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js" defer></script>
+  <script src="assets/volver-a-si.js" defer></script>
+  <script src="assets/volver-a-si-fx.js" defer></script>
 </body>
 </html>
